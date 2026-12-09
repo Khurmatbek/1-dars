@@ -1,0 +1,21 @@
+.box {
+  padding: 30px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #000;
+  text-decoration: none;
+}
+.link::after {
+  display: flex;
+  width: 19px;
+  height: 17px;
+  background-image: url("./images/category_image.svg");
+  background-size: 19px 17px;
+  background-position: center;
+  background-repeat: no-repeat;
+  content: "";
+}
